@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite" thread-count="5" parallel="tests">
+  <test  name="ChromeTest">
+    <parameter name="os" value="Windows"/> 
+    <parameter name="browser" value="chrome"/> 
+    <classes>
+      <class name="testCases.AccountRegistrationTest"/>
+    </classes>
+  </test> <!-- Test -->
+  
+  <test  name="EdgeTest">a
+    <parameter name="os" value="Windows"/> 
+    <parameter name="browser" value="edge"/> 
+    <classes>
+      <class name="testCases.AccountRegistrationTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

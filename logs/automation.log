@@ -1,0 +1,23 @@
+2026-01-10 21:53:20.198 [main] INFO  testCases.AccountRegistrationTest - *********Starting AccountRegistrationTest********
+2026-01-10 21:53:20.516 [main] INFO  testCases.AccountRegistrationTest - Clicked on MyAccount Link
+2026-01-10 21:53:22.054 [main] INFO  testCases.AccountRegistrationTest - CLicked on Register Link
+2026-01-10 21:53:22.057 [main] INFO  testCases.AccountRegistrationTest - Providing Customer details
+2026-01-10 21:53:24.647 [main] INFO  testCases.AccountRegistrationTest - Validating Expected Message
+2026-01-10 21:53:25.280 [main] INFO  testCases.AccountRegistrationTest - Finished AccoutRegistration Test
+2026-01-10 21:53:36.233 [main] INFO  testCases.LoginTest - ******Starting LoginTest*******
+2026-01-10 21:54:02.944 [main] INFO  testCases.LoginDDT - ***********Starting LoginTestDDT Test***************
+2026-01-10 21:54:06.031 [main] INFO  testCases.LoginDDT - ***********Finished LoginTestDDT Test***************
+2026-01-10 21:54:06.051 [main] INFO  testCases.LoginDDT - ***********Starting LoginTestDDT Test***************
+2026-01-10 21:54:08.340 [main] INFO  testCases.LoginDDT - ***********Finished LoginTestDDT Test***************
+2026-01-10 21:54:08.359 [main] INFO  testCases.LoginDDT - ***********Starting LoginTestDDT Test***************
+2026-01-10 21:54:20.410 [main] INFO  testCases.LoginDDT - ***********Starting LoginTestDDT Test***************
+2026-01-10 21:54:32.171 [main] INFO  testCases.LoginDDT - ***********Starting LoginTestDDT Test***************
+2026-01-10 21:54:35.062 [main] INFO  testCases.LoginDDT - ***********Finished LoginTestDDT Test***************
+2026-01-10 21:55:45.426 [main] INFO  testCases.LoginDDT - ***********Starting LoginTestDDT Test***************
+2026-01-10 21:55:48.543 [main] INFO  testCases.LoginDDT - ***********Finished LoginTestDDT Test***************
+2026-01-10 21:55:48.562 [main] INFO  testCases.LoginDDT - ***********Starting LoginTestDDT Test***************
+2026-01-10 21:55:51.229 [main] INFO  testCases.LoginDDT - ***********Finished LoginTestDDT Test***************
+2026-01-10 21:55:51.258 [main] INFO  testCases.LoginDDT - ***********Starting LoginTestDDT Test***************
+2026-01-10 21:55:52.379 [main] INFO  testCases.LoginDDT - ***********Starting LoginTestDDT Test***************
+2026-01-10 21:55:52.431 [main] INFO  testCases.LoginDDT - ***********Starting LoginTestDDT Test***************
+2026-01-10 21:56:51.442 [main] INFO  testCases.LoginTest - ******Starting LoginTest*******

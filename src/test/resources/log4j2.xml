@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN">
+    <!-- ======================
+         Global Properties
+         ====================== -->
+    <Properties>
+        <!-- Root directory for logs -->
+        <Property name="LOG_DIR">logs</Property>
+        
+        <!-- Primary log file -->
+        <Property name="LOG_FILE">${LOG_DIR}/automation.log</Property>
+    </Properties>
+
+    <!-- ======================
+         Appenders (Where logs go)
+         ====================== -->
+    <Appenders>
+
+        <!-- Console Appender (IDE / terminal) -->
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n"/>
+        </Console>
+
+        <!-- Rolling File Appender (writes to file and rotates daily) -->
+        <RollingFile name="FileLogger"
+                     fileName="${LOG_FILE}"
+                     filePattern="${LOG_DIR}/automation-%d{yyyy-MM-dd}.log.gz">
+
+            <PatternLayout>
+                <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n</pattern>
+            </PatternLayout>
+
+            <Policies>
+                <!-- Daily rolling policy -->
+                <TimeBasedTriggeringPolicy interval="1" modulate="true"/>
+            </Policies>
+
+            <!-- Keep up to 10 archived logs -->
+            <DefaultRolloverStrategy max="10"/>
+        </RollingFile>
+
+    </Appenders>
+
+    <!-- ======================
+         Loggers (What to log)
+         ====================== -->
+    <Loggers>
+
+        <!-- Package-specific logger (your automation code) -->
+        <Logger name="com.yourcompany.automation"
+                level="DEBUG"
+                additivity="false">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="FileLogger"/>
+        </Logger>
+
+        <!-- Root logger (fallback) -->
+        <Root level="INFO">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="FileLogger"/>
+        </Root>
+
+    </Loggers>
+</Configuration>
